@@ -1,0 +1,5 @@
+{
+  "$schema": "https://schema.railpack.com",
+  "buildAptPackages": ["libicu-dev", "libzip-dev"],
+  "deployAptPackages": ["libicu72", "libzip4"]
+}
